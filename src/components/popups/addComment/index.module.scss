@@ -1,0 +1,74 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  border-radius: 12px;
+  position: relative;
+  width:613px;
+}
+
+
+
+.buttonCont {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+padding:0 16px ;
+  gap:16px;
+  margin-bottom:24px;
+}
+
+.popupButtons {
+  margin-top:12px;
+  height: 40px;
+  width: 100%;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Inter, sans-serif;
+  font-size: 17px;
+  line-height: 100%;
+  font-weight: 500;
+}
+
+.cancelButton {
+  @extend .popupButtons;
+  cursor: pointer;
+border: 1px solid #FF6B78;
+  background-color: white;
+  color: #FF6B78;
+  &:hover {
+    background-color: #FF6B78;
+    color: white;
+    border-color: white;
+  }
+}
+
+.addButton {
+  @extend .popupButtons;
+  background-color: #FF6B78;
+  color: white;
+  cursor: pointer;
+  border: 1px solid transparent;
+
+  &.disabled {
+    background-color: #ffd3d6;
+    cursor: not-allowed;
+  }
+}
+
+
+.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: not-allowed;
+}

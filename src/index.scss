@@ -1,0 +1,27 @@
+@use './styles/font';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-feature-settings:
+    'liga' 1,
+    'calt' 1; /* fix for Chrome */
+}
+
+div {
+  user-select: none;
+}
+
+#root {
+  width: 99vw;
+  margin: 0 auto;
+}
+
+.ant-modal-content {
+  padding: 0 !important;
+}
+
+div:has(div#root) {
+  overflow: unset !important;
+}

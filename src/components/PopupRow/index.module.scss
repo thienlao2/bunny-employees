@@ -1,0 +1,66 @@
+.wrapper {
+  display: flex;
+  gap:20px;
+}
+
+.inputGroup {
+  font-family: Inter, sans-serif;
+  font-size:16px;
+  font-weight: 400;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 8px;
+  padding-bottom: 20px;
+}
+
+.input {
+  height: 40px;
+  border: 1px solid #E3E3E3;
+  border-radius: 10px;
+  padding: 0 12px;
+}
+
+.commentInput {
+  height: 40px;
+  border: 1px solid #E3E3E3;
+  border-radius: 10px;
+  padding: 12px;
+  font-family: Inter, sans-serif;
+  font-size: 13px;
+  resize: none;
+}
+
+
+.select {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #AAAAAA;
+  border-radius: 10px;
+  padding: 0 36px 0 12px; // Добавлен right padding для стрелки
+  font-size: 14px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: #fff;
+  position: relative;
+  background-image: url('../../assets/expand.svg');
+  background-repeat: no-repeat;
+  background-position: right 12px center; // Позиция стрелки
+  background-size: 12px 7px;
+}
+
+.input {
+  // твои базовые стили
+}
+
+.invalid {
+  border: 1px solid red;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  display: block;
+}
+

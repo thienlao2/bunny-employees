@@ -1,0 +1,41 @@
+.headerContainer {
+  display: flex;
+  background-color: #DEDEEB;
+  height: 55px;
+  border-radius: 12px;
+  align-items: center;
+  gap: 12px;
+  padding-left: 12px;
+  padding-right: 12px;
+  overflow: auto;
+}
+
+.columnCont {
+  width: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  color: #4A4C4F;
+  font-family: Noto Sans, sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 145%;
+
+  &:first-child {
+    min-width: 120px;
+  }
+
+  &:nth-child(2) {
+    min-width: 45px;
+    width:45px;
+  }
+
+  &:nth-child(3) {
+    min-width: 230px;
+  }
+
+  &:nth-child(n+5) {
+    text-align: center;
+  }
+}

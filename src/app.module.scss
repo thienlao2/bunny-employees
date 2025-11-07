@@ -1,0 +1,30 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.countCont {
+  display: flex;
+  gap:4px;
+  align-items: center;
+}
+
+.emptyCont {
+  width: 100px;
+}
+
+.resultText {
+  color: #888A8D;
+  font-family: Noto Sans, sans-serif;
+  font-size: 14px;
+  line-height: 100%;
+  font-weight: 400;
+}
+
+.countText {
+  font-family: Noto Sans, sans-serif;
+  font-size: 14px;
+  line-height: 145%;
+  font-weight: 600;
+}

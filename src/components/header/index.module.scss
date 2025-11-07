@@ -1,0 +1,14 @@
+.headerContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto 16px auto;
+}
+
+.headerName {
+  color: #4A4A4A;
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 140%;
+}
